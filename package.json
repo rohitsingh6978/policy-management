@@ -1,0 +1,30 @@
+{
+  "name": "policy-management",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rohitsingh6978/policy-management.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rohitsingh6978/policy-management/issues"
+  },
+  "homepage": "https://github.com/rohitsingh6978/policy-management#readme",
+  "dependencies": {
+    "csv-parser": "^3.2.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "mongoose": "^9.1.1",
+    "multer": "^2.0.2",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
