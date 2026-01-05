@@ -1,5 +1,5 @@
 # Clone the repository
-git clone <your-repo-link>
+git clone git@github.com:rohitsingh6978/policy-management.git
 
 # Install dependencies
 npm install
